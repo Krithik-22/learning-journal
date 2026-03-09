@@ -1,3 +1,4 @@
+Date: 09-03-2026
 List Comprehension:
 Rule:
 If the if is after the for:

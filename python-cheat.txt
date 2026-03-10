@@ -85,3 +85,13 @@ If you see two fors in one bracket, it's multiple loops in one comprehension:
 
 If you see one comprehension inside another, it's nested comprehension:
 [[x for x in row] for row in matrix]
+
+_____________________________________________________________
+
+Date: 10/03/2026
+Dictionary comprehension Syntax:
+{key_expression: value_expression for item in iterable}
+
+Set Comprehensions
+Syntax:
+{expression for item in iterable}

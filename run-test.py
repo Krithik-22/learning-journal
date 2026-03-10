@@ -52,3 +52,27 @@
 #         result.add(n)
 
 
+# nums = [1,2,3]
+
+# g = (n*10 for n in nums)
+
+# print(list(g))
+# print(list(g))
+
+# g = (i for i in range(5))
+
+# print(next(g))
+# print(next(g))
+# print(list(g))
+
+
+nums = [1,2,3]
+
+g1 = (n*2 for n in nums)
+g2 = (n+1 for n in g1)
+
+print(list(g2))
+
+g1 = 2,4,6
+
+#ouput: [3,5,7]
